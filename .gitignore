@@ -1,0 +1,10 @@
+Builds/
+JuceLibraryCode/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.vcxproj.user
+.vs/
+x64/
