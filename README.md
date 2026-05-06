@@ -1,0 +1,21 @@
+# stanzin_plugin
+
+Made my first JUCE audio plugin/synth 🎹
+
+Still learning audio plugin development and DSP, so this repo is basically me experimenting and building stuff step by step.
+
+Current things in this project:
+- MIDI keyboard input
+- Simple sine wave synth
+- Standalone + VST3 build
+- Basic JUCE GUI
+- Audio generation in C++
+
+Planning to add:
+- Better sound
+- Polyphony
+- ADSR
+- More waveforms
+- Cooler UI
+
+Just experimenting and learning how synths/plugins actually work internally.
