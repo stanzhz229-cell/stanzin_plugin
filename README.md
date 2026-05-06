@@ -1,3 +1,5 @@
+
+https://github.com/user-attachments/assets/69bd0274-5b94-4aeb-803e-d46e3392fc31
 # stanzin_plugin
 
 Made my first JUCE audio plugin/synth 🎹
@@ -19,3 +21,7 @@ Planning to add:
 - Cooler UI
 
 Just experimenting and learning how synths/plugins actually work internally.
+
+
+https://github.com/user-attachments/assets/fd8dcba5-1d43-47ca-946c-c9411e3fa9c5
+
