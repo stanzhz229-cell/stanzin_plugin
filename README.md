@@ -1,5 +1,4 @@
 
-https://github.com/user-attachments/assets/69bd0274-5b94-4aeb-803e-d46e3392fc31
 # stanzin_plugin
 
 Made my first JUCE audio plugin/synth 🎹
